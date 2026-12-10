@@ -1,0 +1,8 @@
+# Self-signed issuer for local/dev clusters (kind, minikube).
+# For a real domain on a public cluster, swap in a Let's Encrypt ClusterIssuer.
+apiVersion: cert-manager.io/v1
+kind: ClusterIssuer
+metadata:
+  name: selfsigned-issuer
+spec:
+  selfSigned: {}

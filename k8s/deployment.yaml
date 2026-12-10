@@ -17,7 +17,7 @@ spec:
       containers:
         - name: wisecow
           # Replaced by the CD job with the freshly built image tag
-          image: ghcr.io/https://github.com/vilaskolitech
+          image: ghcr.io/vilaskolitech/wisecow:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 4499
